@@ -13,9 +13,9 @@ Creates a DDoS custom policy.
 ## SYNTAX
 
 ```
-New-AzDdosCustomPolicy -ResourceGroupName <String> -Name <String> -Location <String>
- [-DetectionRule <PSDdosCustomPolicyDetectionRule[]>] [-Tag <Hashtable>] [-AsJob]
- [-DefaultProfile <IAzureContextContainer>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-AzDdosCustomPolicy -ResourceGroupName <String> -Name <String> -Location <String> [-Tag <Hashtable>]
+ [-DetectionRule <PSDdosCustomPolicyDetectionRule[]>] [-AsJob] [-DefaultProfile <IAzureContextContainer>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
